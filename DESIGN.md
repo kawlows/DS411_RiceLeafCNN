@@ -100,7 +100,7 @@ The best epoch is chosen on the validation set. The test set is used once per mo
 ```
 DS411_RiceLeafCNN/
   RiceLeaf_CNN.ipynb    full pipeline, runs top to bottom
-  Report.docx           the six sections, using the notebook's numbers
+  Narrative_Report.docx the six sections, using the notebook's numbers
   figures/              charts used in the report
   split.csv             which photo is in train, validation and test (the notebook creates it)
   README.md             how to run it, results, citations

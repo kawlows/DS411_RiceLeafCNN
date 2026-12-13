@@ -16,8 +16,8 @@ Near-identical photos were kept in the same split, so the test photos are not ne
 
 ## Files
 
-- `RiceLeaf_CNN.ipynb`: all code, with outputs
-- `Report.docx`: the written report
+- `RiceLeaf_CNN.ipynb`: the experiments and code, with all outputs
+- `Narrative_Report.docx`: the narrative report
 - `figures/`: the charts
 - `DESIGN.md`: the project plan and the changes made to it
 
