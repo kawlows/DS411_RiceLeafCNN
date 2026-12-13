@@ -1,0 +1,6 @@
+# dataset and model files stay out of the repository
+paddy/
+*.parquet
+*.pt
+.ipynb_checkpoints/
+__pycache__/
